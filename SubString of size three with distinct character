@@ -1,0 +1,33 @@
+import java.util.HashSet;
+class Solution{
+   public boolean function(String s)
+   {
+       HashSet<Character> hs=new HashSet<>();
+       for(int i=0;i<s.length();i++)
+       {
+           char ch=s.charAt(i);
+           hs.add(ch);
+       }if(hs.size()==3)
+       {
+           return true;
+       }else{
+           return false;
+       }
+   }
+   public static void main(String[] args)
+   {
+       Solution m=new Solution();
+       int ans=0;
+       int sl=3;
+       String s="srinu";
+       for(int i=0;i<s.length()-sl+1;i++)
+       {
+           boolean temp=m.function(s.substring(i,i+3));
+           if(temp)
+       {
+           ans=ans+1;
+       }
+       }
+       System.out.println(ans);
+   }
+}
